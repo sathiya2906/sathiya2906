@@ -1,21 +1,11 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" alt="Sathiyapriya S — Java Programming Intern, Full-Stack, Cloud IaC & Systems" width="100%" />
+  <img src="./assets/hero-banner.svg?v=2" alt="Sathiyapriya S — Java Programming Intern, Full-Stack, Cloud IaC & Systems" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://isathiyapriya.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ISATHIYAPRIYA.GITHUB.IO-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=111116" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sathiyapriya29"><img src="https://img.shields.io/badge/LINKEDIN-SATHIYAPRIYA29-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111116" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/sathiyapriya29"><img src="https://img.shields.io/badge/LEETCODE-253_SOLVED-f59e0b?style=for-the-badge&logo=leetcode&logoColor=f59e0b&labelColor=111116" alt="LeetCode" /></a>
-</p>
-
-<br />
-
-<p align="center">
-  <img src="./assets/stats-cards.svg" alt="Verified Stats: 20/20 CI-Verified Repos, 5 Live Deployments, 253 LeetCode Solved, 8.40 CGPA" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/breakdown.svg" alt="LeetCode Difficulty Breakdown and Engineering Domain Coverage" width="100%" />
+  <a href="https://leetcode.com/u/sathiyapriya29"><img src="https://img.shields.io/badge/LEETCODE-250+-f59e0b?style=for-the-badge&logo=leetcode&logoColor=f59e0b&labelColor=111116" alt="LeetCode 250+" /></a>
 </p>
 
 ---
