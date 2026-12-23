@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" fill="none">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131319"/>
+      <stop offset="100%" stop-color="#0b0b0f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Panel: Verified LeetCode Breakdown -->
+  <g transform="translate(0, 4)">
+    <rect width="588" height="214" rx="18" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.10"/>
+    <text x="28" y="38" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ef4444" letter-spacing="1.4">PROBLEM SOLVING  ·  LEETCODE</text>
+    <text x="28" y="68" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" fill="#f6f6f8">253 Verified Solutions</text>
+
+    <!-- Easy: 113 / 253 = 44.7% -->
+    <text x="28" y="106" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#d4d4dc">Easy</text>
+    <text x="560" y="106" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700" fill="#4ade80">113 (44.7%)</text>
+    <rect x="28" y="114" width="532" height="10" rx="5" fill="#22222b"/>
+    <rect x="28" y="114" width="238" height="10" rx="5" fill="#22c55e"/>
+
+    <!-- Medium: 104 / 253 = 41.1% -->
+    <text x="28" y="146" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#d4d4dc">Medium</text>
+    <text x="560" y="146" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700" fill="#fbbf24">104 (41.1%)</text>
+    <rect x="28" y="154" width="532" height="10" rx="5" fill="#22222b"/>
+    <rect x="28" y="154" width="219" height="10" rx="5" fill="#f59e0b"/>
+
+    <!-- Hard: 36 / 253 = 14.2% -->
+    <text x="28" y="186" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#d4d4dc">Hard</text>
+    <text x="560" y="186" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700" fill="#f87171">36 (14.2%)</text>
+    <rect x="28" y="194" width="532" height="10" rx="5" fill="#22222b"/>
+    <rect x="28" y="194" width="76" height="10" rx="5" fill="#ef4444"/>
+  </g>
+
+  <!-- Right Panel: Engineering Domain Coverage (20 New Repos) -->
+  <g transform="translate(612, 4)">
+    <rect width="588" height="214" rx="18" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.10"/>
+    <text x="28" y="38" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ef4444" letter-spacing="1.4">ENGINEERING PORTFOLIO  ·  20 NEW REPOS</text>
+    <text x="28" y="68" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" fill="#f6f6f8">12 Domains Covered</text>
+
+    <!-- Row 1 -->
+    <g transform="translate(28, 92)">
+      <rect width="166" height="48" rx="10" fill="#181820" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="14" y="21" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#9898a6">WEB &amp; APIS</text>
+      <text x="14" y="39" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="700" fill="#f4f4f6">6 Repos</text>
+    </g>
+    <g transform="translate(210, 92)">
+      <rect width="166" height="48" rx="10" fill="#181820" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="14" y="21" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#9898a6">C / C++ SYSTEMS</text>
+      <text x="14" y="39" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="700" fill="#f4f4f6">3 Repos</text>
+    </g>
+    <g transform="translate(392, 92)">
+      <rect width="168" height="48" rx="10" fill="#181820" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="14" y="21" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#9898a6">CLOUD &amp; DEVOPS</text>
+      <text x="14" y="39" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="700" fill="#f4f4f6">3 Repos</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(28, 150)">
+      <rect width="166" height="48" rx="10" fill="#181820" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="14" y="21" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#9898a6">AI/ML &amp; DATA/SQL</text>
+      <text x="14" y="39" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="700" fill="#f4f4f6">3 Repos</text>
+    </g>
+    <g transform="translate(210, 150)">
+      <rect width="166" height="48" rx="10" fill="#181820" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="14" y="21" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#9898a6">SECURITY &amp; QA</text>
+      <text x="14" y="39" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="700" fill="#f4f4f6">3 Repos</text>
+    </g>
+    <g transform="translate(392, 150)">
+      <rect width="168" height="48" rx="10" fill="#181820" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="14" y="21" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#9898a6">NETWORKING</text>
+      <text x="14" y="39" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="700" fill="#f4f4f6">2 Repos</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070709"/>
+      <stop offset="55%" stop-color="#0f0f14"/>
+      <stop offset="100%" stop-color="#170a0c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="86%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#dc2626" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="10%" cy="90%" r="42%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="50%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f87171"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="270" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="270" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="270" rx="20" fill="url(#glow)"/>
+  <rect width="1200" height="270" rx="20" fill="url(#glowL)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="19.5" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Top crimson hairline -->
+  <rect x="52" y="0" width="220" height="3" rx="1.5" fill="url(#accentBar)"/>
+
+  <!-- Decorative terminal/code corner card -->
+  <g transform="translate(835, 48)">
+    <rect width="315" height="174" rx="14" fill="#121218" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="22" cy="22" r="5" fill="#ef4444"/>
+    <circle cx="38" cy="22" r="5" fill="#3f3f46"/>
+    <circle cx="54" cy="22" r="5" fill="#3f3f46"/>
+    <text x="74" y="26" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#8b8b96">profile.json</text>
+    <line x1="1" y1="38" x2="314" y2="38" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="20" y="66" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#f87171">"role"</text>
+    <text x="78" y="66" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#a1a1aa">: </text>
+    <text x="90" y="66" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#f4f4f6">"Java Intern @ Codomax",</text>
+    <text x="20" y="92" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#f87171">"degree"</text>
+    <text x="94" y="92" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#a1a1aa">: </text>
+    <text x="106" y="92" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#f4f4f6">"B.E. CSE (2024-2028)",</text>
+    <text x="20" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#f87171">"cgpa"</text>
+    <text x="78" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#a1a1aa">: </text>
+    <text x="90" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#4ade80">8.40</text>
+    <text x="122" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#a1a1aa">,</text>
+    <text x="20" y="144" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#f87171">"ci_green"</text>
+    <text x="110" y="144" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#a1a1aa">: </text>
+    <text x="122" y="144" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#4ade80">"20 / 20 repos"</text>
+  </g>
+
+  <!-- Status pill -->
+  <g transform="translate(52, 46)">
+    <rect width="340" height="28" rx="14" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-opacity="0.40"/>
+    <circle cx="16" cy="14" r="4" fill="#ef4444">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="29" y="18" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600" fill="#fca5a5" letter-spacing="0.4">OPEN TO SUMMER &amp; 6-MONTH INTERNSHIPS</text>
+  </g>
+
+  <!-- Name -->
+  <text x="52" y="138" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" fill="#f6f6f8" letter-spacing="-1.6">SATHIYAPRIYA S</text>
+  <circle cx="524" cy="129" r="7" fill="#ef4444"/>
+
+  <!-- Role & Meta -->
+  <text x="52" y="176" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#ef4444">Java Programming Intern</text>
+  <text x="292" y="176" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#d4d4dc">  ·  Full-Stack, Cloud IaC &amp; Systems</text>
+
+  <text x="52" y="212" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13.5" fill="#9898a6">Tiruppur, Tamil Nadu, India  |  VSB College of Engineering  |  isathiyapriya.github.io</text>
+
+  <!-- Bottom animated accent bar -->
+  <rect x="52" y="236" width="160" height="3" rx="1.5" fill="url(#accentBar)">
+    <animate attributeName="width" values="120;240;120" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</svg>
