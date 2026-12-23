@@ -66,8 +66,7 @@
   </g>
 
   <!-- Name -->
-  <text x="52" y="138" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" fill="#f6f6f8" letter-spacing="-1.6">SATHIYAPRIYA S</text>
-  <circle cx="524" cy="129" r="7" fill="#ef4444"/>
+  <text x="52" y="138" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" fill="#f6f6f8" letter-spacing="-1.6">SATHIYAPRIYA S<tspan fill="#ef4444">.</tspan></text>
 
   <!-- Role & Meta -->
   <text x="52" y="176" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#ef4444">Java Programming Intern</text>

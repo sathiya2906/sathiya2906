@@ -6,7 +6,6 @@
   <a href="https://isathiyapriya.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ISATHIYAPRIYA.GITHUB.IO-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=111116" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sathiyapriya29"><img src="https://img.shields.io/badge/LINKEDIN-SATHIYAPRIYA29-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111116" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/sathiyapriya29"><img src="https://img.shields.io/badge/LEETCODE-253_SOLVED-f59e0b?style=for-the-badge&logo=leetcode&logoColor=f59e0b&labelColor=111116" alt="LeetCode" /></a>
-  <a href="https://github.com/sathiya2906?tab=repositories"><img src="https://img.shields.io/badge/REPOS-20_CI_GREEN-22c55e?style=for-the-badge&logo=githubactions&logoColor=22c55e&labelColor=111116" alt="CI Green Repos" /></a>
 </p>
 
 <br />
